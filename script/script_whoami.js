@@ -27,7 +27,7 @@ function updateClock() {
 }
 
 updateClock();
-setInterval(updateClock, 100);
+setInterval(updateClock, 1000);
 
 const routes = {
   projects: { cmd: "cd projects/", href: "projects.html" },
